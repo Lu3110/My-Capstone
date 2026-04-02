@@ -1,0 +1,8 @@
+All the libraries I used :
+
+pandas
+numpy
+seaborn
+matplotlib.pyplot
+sklearn.preprocessing
+sklearn.metrics.pairwise 
